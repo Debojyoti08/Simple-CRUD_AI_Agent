@@ -19,7 +19,7 @@ This project is an **AI-driven CRUD application** where natural language queries
 
 * **Backend:** FastAPI
 * **Agent Framework:** LangGraph
-* **LLM:** Groq (LLaMA / Mixtral)
+* **LLM:** Ollama (qwen3.5:2b) / Groq 
 * **Database:** PostgreSQL
 * **ORM:** SQLAlchemy
 * **Validation:** Pydantic
