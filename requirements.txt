@@ -1,0 +1,16 @@
+sqlalchemy
+langchain
+langchain_community
+langchain_ollama
+langchain_core
+langgraph
+fastapi
+uvicorn
+psycopg2
+sqlacodegen
+livekit
+livekit-agents
+livekit-plugins-groq
+livekit-plugins-silero
+python-dotenv
+requests
